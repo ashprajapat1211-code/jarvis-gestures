@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+.vscode/
+logs/
+watch_folder/
+.gemini/
